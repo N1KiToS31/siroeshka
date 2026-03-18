@@ -1,0 +1,39 @@
+.hero{
+  display: flex;
+  padding-top: 100px;
+  height: 776px;
+  flex-direction: column;
+
+  &__img{
+    position: absolute;
+    margin-left: -30px;
+  }
+  &__title{
+    width:666px;
+  }
+
+  &__subtitle{
+    margin-top: 36px;
+    font-size: 40px;
+    font-weight: 200;
+    font-family: var(--font-fam);
+    width: 640px;
+    line-height: 1.2;
+  }
+
+  &__button{
+    background-color: #FBB417;
+    width: 422px;
+    height: 119px;
+    border-radius: 20px;
+    margin-left: auto;
+    margin-top: auto;
+    z-index: 3;
+
+    &-text{
+      margin:0;
+      font-size: 36px;
+      font-weight: 600;
+    }
+  }
+}

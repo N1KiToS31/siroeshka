@@ -1,0 +1,12 @@
+body{
+    margin: 0;
+}
+
+:root{
+    background-color: #EAF2FA;
+    padding: 32px 360px 0 360px;
+}
+
+button:hover{
+    cursor: pointer;
+}

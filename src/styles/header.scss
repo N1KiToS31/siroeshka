@@ -1,0 +1,78 @@
+.header {
+  position: fixed;
+  z-index: 5;
+  width: 100%;
+  max-width: 1200px;
+  height: 75px;
+  background-color: #FFFFFF;
+  border-radius: 100px;
+  margin-bottom: 85px;
+  font-family: var(--font-fam);
+
+
+  &__nav{
+    height: 75px;
+    display: flex;
+    align-items: center;
+  }
+
+  &__list{
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding-left: 40px;
+    gap: 60px;
+    height: 20px;
+    line-height: 20px;
+    font-size: 20px;
+    font-weight: 500;
+  }
+
+  &__logo{
+    position: relative;
+    margin-left: 55px;
+    width: 146px;
+    height: 54.07px;
+  }
+
+  &__button{
+    width: 24px;
+    height: 24px;
+  }
+
+  &__buttons{
+    display: flex;
+    margin-left: 88px;
+    gap: 90px;
+  }
+}
+
+
+.solo{
+  padding: 0;
+  gap:0;
+  margin-left: 50px;
+  font-size: 20px;
+  width: 95px;
+}
+
+.lk{
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background-color: #7F3078;
+  margin-left: auto;
+}
+
+button{
+  border: none;
+  background-color: transparent;
+  margin: 0;
+  padding: 0;
+  height: 24px;
+}
+
+.link{
+  text-decoration: none;
+  color: black;
+}
